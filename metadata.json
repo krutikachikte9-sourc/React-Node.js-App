@@ -1,0 +1,6 @@
+{
+  "name": "Secure JWT Dashboard",
+  "description": "Full-stack React and Express applet with custom JWT authentication, featuring user-specific dashboards and an interactive admin page listing all members.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
